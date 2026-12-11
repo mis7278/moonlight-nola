@@ -1,0 +1,953 @@
+{
+ "lines": [
+  {
+   "who": "luis",
+   "text": "Alright, my friend. French Quarter, Decatur Street."
+  },
+  {
+   "who": "luis",
+   "text": "That'll be twenty-three fifty."
+  },
+  {
+   "who": "me",
+   "text": "Here you go. Keep the change."
+  },
+  {
+   "who": "me",
+   "text": "Give me money."
+  },
+  {
+   "who": "luis",
+   "text": "Uh... I think it's the other way around, man."
+  },
+  {
+   "who": "luis",
+   "text": "Thanks, man! First time in New Orleans?"
+  },
+  {
+   "who": "me",
+   "text": "Yes, it's my first time."
+  },
+  {
+   "who": "me",
+   "text": "Yes, I am first."
+  },
+  {
+   "who": "luis",
+   "text": "Welcome to the Big Easy! Let the good times roll!"
+  },
+  {
+   "who": "luis",
+   "text": "If you get lost, just ask somebody. Folks around here love to talk."
+  },
+  {
+   "who": "me",
+   "text": "Excuse me. Can you help me?"
+  },
+  {
+   "who": "me",
+   "text": "Hey! You! Help!"
+  },
+  {
+   "who": "odette",
+   "text": "Lord have mercy! You scared me, baby."
+  },
+  {
+   "who": "odette",
+   "text": "Sure, sugar. What do you need?"
+  },
+  {
+   "who": "me",
+   "text": "Where is Royal Street?"
+  },
+  {
+   "who": "me",
+   "text": "Where Royal Street go?"
+  },
+  {
+   "who": "odette",
+   "text": "Royal Street? Oh, that's easy, honey."
+  },
+  {
+   "who": "odette",
+   "text": "Walk up St. Peter Street, two blocks. Then turn left on Royal."
+  },
+  {
+   "who": "odette",
+   "text": "What are you looking for over there?"
+  },
+  {
+   "who": "me",
+   "text": "Moonlight Records. It was my grandfather's shop."
+  },
+  {
+   "who": "me",
+   "text": "I look record."
+  },
+  {
+   "who": "odette",
+   "text": "Moonlight Records? You're Sonny Kim's grandbaby?"
+  },
+  {
+   "who": "odette",
+   "text": "Oh, honey... I'm so sorry about your granddaddy. He was a good man."
+  },
+  {
+   "who": "me",
+   "text": "Thank you. That means a lot."
+  },
+  {
+   "who": "me",
+   "text": "It's okay. No problem."
+  },
+  {
+   "who": "odette",
+   "text": "Here, take a praline. On the house."
+  },
+  {
+   "who": "me",
+   "text": "That's so kind of you. Thank you!"
+  },
+  {
+   "who": "me",
+   "text": "How much?"
+  },
+  {
+   "who": "odette",
+   "text": "Nothing, baby! 'On the house' means it's free."
+  },
+  {
+   "who": "earl",
+   "text": "We're closed, son. Come back tomorrow."
+  },
+  {
+   "who": "me",
+   "text": "I'm Sonny Kim's grandson. My name is Doyun."
+  },
+  {
+   "who": "me",
+   "text": "Open the door."
+  },
+  {
+   "who": "earl",
+   "text": "Excuse me? Who do you think you are?"
+  },
+  {
+   "who": "earl",
+   "text": "Sonny's grandson? Well, I'll be..."
+  },
+  {
+   "who": "earl",
+   "text": "Lord, you got his eyes. I'm Earl. Earl Batiste."
+  },
+  {
+   "who": "earl",
+   "text": "Me and your granddaddy played music together for forty years. Best trumpet on Frenchmen Street."
+  },
+  {
+   "who": "me",
+   "text": "Nice to meet you, Mr. Batiste."
+  },
+  {
+   "who": "me",
+   "text": "You are old man."
+  },
+  {
+   "who": "earl",
+   "text": "Hey now. I'm old, not deaf."
+  },
+  {
+   "who": "earl",
+   "text": "Call me Earl. Everybody does."
+  },
+  {
+   "who": "earl",
+   "text": "Listen, son. I gotta be honest with you. This shop is in trouble."
+  },
+  {
+   "who": "earl",
+   "text": "A man named Vincent Marchand wants this building. He keeps sending his boys around."
+  },
+  {
+   "who": "earl",
+   "text": "Your granddaddy always said no. Now it's your call."
+  },
+  {
+   "who": "me",
+   "text": "I'm not selling. This was Grandpa's place."
+  },
+  {
+   "who": "me",
+   "text": "I don't know yet. I need some time."
+  },
+  {
+   "who": "earl",
+   "text": "That's fair. Take your time, son."
+  },
+  {
+   "who": "earl",
+   "text": "Now go on down to Jackson Square. My granddaughter Claire is singing there tonight."
+  },
+  {
+   "who": "earl",
+   "text": "Tell her Earl sent you. And hey — don't be shy."
+  },
+  {
+   "who": "claire",
+   "text": "♪ Moonlight on Royal Street... you never walk alone... ♪"
+  },
+  {
+   "who": "claire",
+   "text": "Oh! Hi. Were you listening the whole time?"
+  },
+  {
+   "who": "me",
+   "text": "Yes. You have a beautiful voice."
+  },
+  {
+   "who": "me",
+   "text": "Yes. You sing very good."
+  },
+  {
+   "who": "claire",
+   "text": "Ha! You mean 'very well'? Thanks anyway."
+  },
+  {
+   "who": "me",
+   "text": "No. I'm busy."
+  },
+  {
+   "who": "claire",
+   "text": "Oh... okay then."
+  },
+  {
+   "who": "claire",
+   "text": "Thank you. That's really sweet."
+  },
+  {
+   "who": "claire",
+   "text": "I'm Claire. I don't think I've seen you around here."
+  },
+  {
+   "who": "me",
+   "text": "I'm Doyun. Earl sent me. I'm Sonny Kim's grandson."
+  },
+  {
+   "who": "me",
+   "text": "My name Doyun. I from Korea."
+  },
+  {
+   "who": "claire",
+   "text": "Wait — Sonny's grandson? Grandpa Earl talks about Sonny all the time!"
+  },
+  {
+   "who": "claire",
+   "text": "He taught me my first song when I was little. I really miss him."
+  },
+  {
+   "who": "me",
+   "text": "Me too. I wish I knew him better."
+  },
+  {
+   "who": "me",
+   "text": "Why?"
+  },
+  {
+   "who": "claire",
+   "text": "Well... welcome to New Orleans, Doyun. You're gonna love it here."
+  },
+  {
+   "who": "claire",
+   "text": "Hey! My bag! Somebody stop him!"
+  },
+  {
+   "who": "thug",
+   "text": "Back off, man! This ain't your business!"
+  },
+  {
+   "who": "thug",
+   "text": "You picked the wrong night to be a hero, kid."
+  },
+  {
+   "who": "thug",
+   "text": "Ugh... This ain't over. Mr. Marchand always gets what he wants."
+  },
+  {
+   "who": "claire",
+   "text": "Doyun! Are you okay? You got hurt!"
+  },
+  {
+   "who": "me",
+   "text": "I'm okay. Here's your bag."
+  },
+  {
+   "who": "me",
+   "text": "I'm fine. It's just a scratch."
+  },
+  {
+   "who": "me",
+   "text": "I am die."
+  },
+  {
+   "who": "claire",
+   "text": "You didn't have to do that... but thank you. Really."
+  },
+  {
+   "who": "claire",
+   "text": "Those guys work for Vincent Marchand. He wants Grandpa's shop."
+  },
+  {
+   "who": "claire",
+   "text": "He thinks he can buy the whole French Quarter."
+  },
+  {
+   "who": "claire",
+   "text": "Come on. Let's get you back to the shop. Grandpa has a first-aid kit."
+  },
+  {
+   "who": "me",
+   "text": "Okay. Let's go together."
+  },
+  {
+   "who": "me",
+   "text": "Lead the way."
+  },
+  {
+   "who": "vincent",
+   "text": "Ah. You must be the grandson. Vincent Marchand. A pleasure."
+  },
+  {
+   "who": "vincent",
+   "text": "I'll get straight to the point. I'd like to buy this building. Two hundred thousand dollars. Cash."
+  },
+  {
+   "who": "vincent",
+   "text": "A very generous offer. You could go back to Korea a rich man."
+  },
+  {
+   "who": "me",
+   "text": "No, thank you. It's not for sale."
+  },
+  {
+   "who": "me",
+   "text": "Sorry, I'm not interested."
+  },
+  {
+   "who": "me",
+   "text": "Yes! Money, please!"
+  },
+  {
+   "who": "claire",
+   "text": "Doyun... seriously?"
+  },
+  {
+   "who": "vincent",
+   "text": "Hm. You'll change your mind. Everybody does, eventually."
+  },
+  {
+   "who": "vincent",
+   "text": "Enjoy New Orleans... while you can."
+  },
+  {
+   "who": "earl",
+   "text": "Son, you just made an old man real proud."
+  },
+  {
+   "who": "claire",
+   "text": "Hey, Doyun. I'm singing at the Blue Heron on Frenchmen Street. Come tomorrow night?"
+  },
+  {
+   "who": "me",
+   "text": "I'd love to. I'll be there."
+  },
+  {
+   "who": "me",
+   "text": "Sure, sounds fun."
+  },
+  {
+   "who": "me",
+   "text": "Maybe. I don't know."
+  },
+  {
+   "who": "claire",
+   "text": "Oh. Well... if you feel like it."
+  },
+  {
+   "who": "claire",
+   "text": "Great! It's a date— I mean, it's a plan!"
+  },
+  {
+   "who": "luis",
+   "text": "Doyun! Hey, it's me, Luis — the cab driver!"
+  },
+  {
+   "who": "luis",
+   "text": "I play bass here on weekends. Small world, huh?"
+  },
+  {
+   "who": "me",
+   "text": "Small world! Good to see you again."
+  },
+  {
+   "who": "me",
+   "text": "The world is small size."
+  },
+  {
+   "who": "luis",
+   "text": "Claire's on at nine. You got some time to kill. Go check out the neighborhood!"
+  },
+  {
+   "who": "npc",
+   "text": "Hey there! How's it going?"
+  },
+  {
+   "who": "npcm",
+   "text": "Hey there! How's it going?"
+  },
+  {
+   "who": "me",
+   "text": "Pretty good. How about you?"
+  },
+  {
+   "who": "me",
+   "text": "I go there."
+  },
+  {
+   "who": "npc",
+   "text": "Can't complain. Have a good one!"
+  },
+  {
+   "who": "npcm",
+   "text": "Can't complain. Have a good one!"
+  },
+  {
+   "who": "npc",
+   "text": "Beautiful evening, huh?"
+  },
+  {
+   "who": "npcm",
+   "text": "Beautiful evening, huh?"
+  },
+  {
+   "who": "me",
+   "text": "Yeah, it's really nice."
+  },
+  {
+   "who": "me",
+   "text": "Yes, I am beautiful."
+  },
+  {
+   "who": "npc",
+   "text": "Enjoy it while it lasts. It's gonna rain later."
+  },
+  {
+   "who": "npcm",
+   "text": "Enjoy it while it lasts. It's gonna rain later."
+  },
+  {
+   "who": "npc",
+   "text": "Excuse me, do you have the time?"
+  },
+  {
+   "who": "npcm",
+   "text": "Excuse me, do you have the time?"
+  },
+  {
+   "who": "me",
+   "text": "Sorry, I don't have a watch."
+  },
+  {
+   "who": "me",
+   "text": "Yes, I have a lot of time."
+  },
+  {
+   "who": "npc",
+   "text": "No worries. Thanks anyway!"
+  },
+  {
+   "who": "npcm",
+   "text": "No worries. Thanks anyway!"
+  },
+  {
+   "who": "npc",
+   "text": "You're not from around here, are you?"
+  },
+  {
+   "who": "npcm",
+   "text": "You're not from around here, are you?"
+  },
+  {
+   "who": "me",
+   "text": "No, I'm from Korea."
+  },
+  {
+   "who": "me",
+   "text": "Yes, I am not."
+  },
+  {
+   "who": "npc",
+   "text": "Korea! Welcome to New Orleans, man!"
+  },
+  {
+   "who": "npcm",
+   "text": "Korea! Welcome to New Orleans, man!"
+  },
+  {
+   "who": "npc",
+   "text": "Have you tried beignets yet?"
+  },
+  {
+   "who": "npcm",
+   "text": "Have you tried beignets yet?"
+  },
+  {
+   "who": "me",
+   "text": "Not yet. Are they good?"
+  },
+  {
+   "who": "me",
+   "text": "I am beignets."
+  },
+  {
+   "who": "npc",
+   "text": "Oh, you gotta try 'em! There's a great café on Decatur."
+  },
+  {
+   "who": "npcm",
+   "text": "Oh, you gotta try 'em! There's a great café on Decatur."
+  },
+  {
+   "who": "npc",
+   "text": "You look a little lost, honey. Need help?"
+  },
+  {
+   "who": "npcm",
+   "text": "You look a little lost, honey. Need help?"
+  },
+  {
+   "who": "me",
+   "text": "I'm okay, thanks. Just looking around."
+  },
+  {
+   "who": "me",
+   "text": "Lost! I am lost thing!"
+  },
+  {
+   "who": "npc",
+   "text": "Alright. Y'all have a blessed day!"
+  },
+  {
+   "who": "npcm",
+   "text": "Alright. Y'all have a blessed day!"
+  },
+  {
+   "who": "npc",
+   "text": "Nice shirt! Where did you get it?"
+  },
+  {
+   "who": "npcm",
+   "text": "Nice shirt! Where did you get it?"
+  },
+  {
+   "who": "me",
+   "text": "Thanks! I got it in Seoul."
+  },
+  {
+   "who": "me",
+   "text": "I get it yesterday store."
+  },
+  {
+   "who": "npc",
+   "text": "Seoul? Cool! I always wanted to go there."
+  },
+  {
+   "who": "npcm",
+   "text": "Seoul? Cool! I always wanted to go there."
+  },
+  {
+   "who": "npc",
+   "text": "Laissez les bons temps rouler!"
+  },
+  {
+   "who": "npcm",
+   "text": "Laissez les bons temps rouler!"
+  },
+  {
+   "who": "me",
+   "text": "Sorry, what does that mean?"
+  },
+  {
+   "who": "me",
+   "text": "Yes."
+  },
+  {
+   "who": "npc",
+   "text": "It means 'Let the good times roll!' That's how we live down here."
+  },
+  {
+   "who": "npcm",
+   "text": "It means 'Let the good times roll!' That's how we live down here."
+  }
+ ],
+ "words": [
+  "'em",
+  "a",
+  "about",
+  "again",
+  "ah",
+  "ain't",
+  "all",
+  "alone",
+  "alright",
+  "always",
+  "am",
+  "an",
+  "and",
+  "anyway",
+  "are",
+  "around",
+  "ask",
+  "at",
+  "baby",
+  "back",
+  "bag",
+  "bass",
+  "batiste",
+  "be",
+  "beautiful",
+  "beignets",
+  "best",
+  "better",
+  "big",
+  "blessed",
+  "blocks",
+  "blue",
+  "bons",
+  "boys",
+  "building",
+  "business",
+  "busy",
+  "but",
+  "buy",
+  "cab",
+  "caf",
+  "call",
+  "can",
+  "can't",
+  "cash",
+  "change",
+  "check",
+  "claire",
+  "claire's",
+  "closed",
+  "come",
+  "complain",
+  "cool",
+  "could",
+  "date",
+  "day",
+  "deaf",
+  "decatur",
+  "did",
+  "didn't",
+  "die",
+  "do",
+  "does",
+  "dollars",
+  "don't",
+  "door",
+  "down",
+  "doyun",
+  "driver",
+  "earl",
+  "easy",
+  "enjoy",
+  "evening",
+  "eventually",
+  "everybody",
+  "excuse",
+  "eyes",
+  "fair",
+  "feel",
+  "fifty",
+  "fine",
+  "first",
+  "first-aid",
+  "folks",
+  "for",
+  "forty",
+  "free",
+  "french",
+  "frenchmen",
+  "friend",
+  "from",
+  "fun",
+  "generous",
+  "get",
+  "gets",
+  "give",
+  "go",
+  "going",
+  "gonna",
+  "good",
+  "got",
+  "gotta",
+  "grandbaby",
+  "granddaddy",
+  "granddaughter",
+  "grandfather's",
+  "grandpa",
+  "grandpa's",
+  "grandson",
+  "great",
+  "guys",
+  "ha",
+  "has",
+  "have",
+  "he",
+  "help",
+  "her",
+  "here",
+  "here's",
+  "hero",
+  "heron",
+  "hey",
+  "hi",
+  "him",
+  "his",
+  "hm",
+  "honest",
+  "honey",
+  "house",
+  "how",
+  "how's",
+  "huh",
+  "hundred",
+  "hurt",
+  "i",
+  "i'd",
+  "i'll",
+  "i'm",
+  "i've",
+  "if",
+  "in",
+  "interested",
+  "is",
+  "it",
+  "it's",
+  "jackson",
+  "just",
+  "keep",
+  "keeps",
+  "kid",
+  "kill",
+  "kim's",
+  "kind",
+  "kit",
+  "knew",
+  "know",
+  "korea",
+  "laissez",
+  "lasts",
+  "later",
+  "lead",
+  "left",
+  "les",
+  "let",
+  "let's",
+  "like",
+  "listen",
+  "listening",
+  "little",
+  "live",
+  "look",
+  "looking",
+  "lord",
+  "lost",
+  "lot",
+  "love",
+  "luis",
+  "made",
+  "man",
+  "marchand",
+  "maybe",
+  "me",
+  "mean",
+  "means",
+  "meet",
+  "mercy",
+  "mind",
+  "miss",
+  "money",
+  "moonlight",
+  "mr",
+  "much",
+  "music",
+  "must",
+  "my",
+  "name",
+  "named",
+  "need",
+  "neighborhood",
+  "never",
+  "new",
+  "nice",
+  "night",
+  "nine",
+  "no",
+  "not",
+  "nothing",
+  "now",
+  "of",
+  "off",
+  "offer",
+  "oh",
+  "okay",
+  "old",
+  "on",
+  "one",
+  "open",
+  "orleans",
+  "other",
+  "out",
+  "over",
+  "peter",
+  "picked",
+  "place",
+  "plan",
+  "play",
+  "played",
+  "please",
+  "pleasure",
+  "point",
+  "praline",
+  "pretty",
+  "problem",
+  "proud",
+  "quarter",
+  "rain",
+  "real",
+  "really",
+  "record",
+  "records",
+  "rich",
+  "roll",
+  "roll!",
+  "rouler",
+  "royal",
+  "said",
+  "sale",
+  "scared",
+  "scratch",
+  "see",
+  "seen",
+  "selling",
+  "sending",
+  "sent",
+  "seoul",
+  "seriously",
+  "shirt",
+  "shop",
+  "shy",
+  "sing",
+  "singing",
+  "size",
+  "small",
+  "so",
+  "some",
+  "somebody",
+  "son",
+  "song",
+  "sonny",
+  "sonny's",
+  "sorry",
+  "sounds",
+  "square",
+  "st",
+  "stop",
+  "store",
+  "straight",
+  "street",
+  "sugar",
+  "sure",
+  "sweet",
+  "take",
+  "talk",
+  "talks",
+  "taught",
+  "tell",
+  "temps",
+  "thank",
+  "thanks",
+  "that",
+  "that'll",
+  "that's",
+  "the",
+  "then",
+  "there",
+  "there's",
+  "they",
+  "thing",
+  "think",
+  "thinks",
+  "this",
+  "those",
+  "thousand",
+  "time",
+  "times",
+  "to",
+  "together",
+  "tomorrow",
+  "tonight",
+  "too",
+  "tried",
+  "trouble",
+  "trumpet",
+  "try",
+  "turn",
+  "twenty-three",
+  "two",
+  "ugh",
+  "uh",
+  "up",
+  "very",
+  "vincent",
+  "voice",
+  "wait",
+  "walk",
+  "wanted",
+  "wants",
+  "was",
+  "watch",
+  "way",
+  "we",
+  "we're",
+  "weekends",
+  "welcome",
+  "well",
+  "were",
+  "what",
+  "when",
+  "where",
+  "while",
+  "who",
+  "whole",
+  "why",
+  "wish",
+  "with",
+  "work",
+  "world",
+  "worries",
+  "wrong",
+  "y'all",
+  "yeah",
+  "years",
+  "yes",
+  "yesterday",
+  "yet",
+  "you",
+  "you'll",
+  "you're",
+  "your"
+ ]
+}

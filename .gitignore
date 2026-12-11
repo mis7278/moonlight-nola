@@ -1,0 +1,4 @@
+art/cand/
+art/src/
+__pycache__/
+*.pyc
